@@ -1,0 +1,138 @@
+body{
+    background: #0f2027;
+    background: -webkit-linear-gradient(to right,#2c5364,#203a43,#0f2027);
+    background: linear-gradient(to right, #2c5364, #203a43, #0f2027);
+}
+
+/* -------GALLERY SECTION------- */
+
+#Gallery{
+    position: relative;
+    z-index: 1;
+}
+#Gallery .row .item{
+    width: 250px;
+    height: 250px;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+#Gallery .row .item img{
+    transition-duration: .5s;
+}
+#Gallery .row .item .layout{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, .5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition-duration: .5s;
+}
+#Gallery .row .item:hover img{
+    transform: scale(1.2);
+}
+#Gallery .row .item:hover .layout{
+    opacity: 1;
+}
+#Gallery .row .item .layout i{
+    color: #fff;
+    font-size: 30px;
+    transition-duration: .5s;
+    cursor: pointer;
+}
+#Gallery .row .item .layout i:hover{
+    transform: rotate(180deg);
+    color: #f9ec31;
+}
+
+/* -------POPUP------- */
+
+.popUp{
+    background-color: rgba(0, 0, 0, .4);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition-duration: .5s;
+    perspective: 600px;
+}
+.popUp.show{
+    opacity: 1;
+    z-index: 2;
+}
+.popUp .box{
+    width: 500px;
+    height: 500px;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+.popUp .box i,
+.popUp .box .indicators{
+    position: absolute;
+}
+.popUp .box i,
+.popUp .box .indicators ul li{
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #0f2027;
+    background: -webkit-linear-gradient(to right,#2c5364,#203a43,#0f2027);
+    background: linear-gradient(to right, #2c5364, #203a43, #0f2027);
+    color: #f9ec31;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.popUp .box .exit{
+    top: 20px;
+    right: 20px;
+}
+.popUp .box .next{
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+}
+.popUp .box .prev{
+    top: 50%;
+    left: 20px;
+    transform: translateY(-50%);
+}
+.popUp .box .indicators{
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    overflow-x: auto;
+}
+.popUp .box .indicators ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    width: fit-content;
+    margin-inline: auto;
+}
+.popUp .box .indicators ul li{
+    font-weight: 500;
+}
+.popUp .box .indicators ul li.active{
+    background: #fff;
+}
+
+.wrong{
+    animation: wrongIndex .5s;
+}
+.same{
+    animation: sameIndex .5s;
+}

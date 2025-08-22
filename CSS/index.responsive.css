@@ -1,0 +1,59 @@
+@media (max-width: 1300px) {
+    .popUp .box{
+        width: 280px;
+        height: 280px;
+    }
+    .popUp .box i,
+    .popUp .box .indicators ul li{
+        width: 25px;
+        height: 25px;
+        font-size: 13px;
+    }
+    .popUp .box .indicators {
+        width: 80%
+    }
+}
+
+@media (min-width: 371px) and (max-width: 1300px) {
+
+}
+
+@media (min-width: 577px) and (max-width: 1300px) {
+    .popUp .box{
+        width: 350px;
+        height: 350px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1300px) {
+    .popUp .box{
+        width: 400px;
+        height: 400px;
+    }
+    .popUp .box i,
+    .popUp .box .indicators ul li{
+        width: 30px;
+        height: 30px;
+        font-size: 15px;
+    }
+    .popUp .box .indicators {
+        width: 90%
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1300px) {
+    .popUp .box{
+        width: 500px;
+        height: 500px;
+    }
+    .popUp .box i,
+    .popUp .box .indicators ul li{
+        width: 32px;
+        height: 32px;
+        font-size: 16px;
+    }
+}
+
+@media (min-width: 1181px) and (max-width: 1300px) {
+
+}
